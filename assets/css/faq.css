@@ -1,0 +1,62 @@
+.faq-page h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.faq-updated {
+  text-align: right;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.faq-section {
+  margin-bottom: 2.5rem;
+}
+
+.faq-section h2 {
+  font-size: 1.5rem;
+  margin: 1.5rem 0 1rem;
+  color: #f89bba;
+}
+
+.faq-section h3 {
+  font-size: 1.2rem;
+  margin: 1rem 0 0.5rem;
+  border-left: 4px solid #f89bba;
+  padding-left: 0.5rem;
+}
+
+/* Q（dt部分） */
+.faq-list dt {
+  font-weight: bold;
+  color: #333;
+  margin: 1rem 0 0.2rem;
+  padding-left: 4rem;
+  text-indent: -2rem;  /* Q番号を左端に出す */
+  line-height: 1.6;
+}
+
+/* A（dd部分） */
+.faq-list dd {
+  color: #555;
+  margin: 0 0 0.8rem 0;
+  padding-left: 4rem;
+  text-indent: -2rem;  /* A番号を左端に出す */
+  line-height: 1.6;
+}
+
+/* QとAを少し差別化（Aを淡い色に） */
+.faq-list dd {
+  color: #444;
+}
+
+/* 事務局情報 */
+.faq-contact {
+  padding: 1.5rem;
+  background: #f9f9f9;
+  border-radius: 8px;
+  margin-top: 3rem;
+  font-size: 0.95rem;
+  text-align: center;
+}

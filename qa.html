@@ -1,0 +1,169 @@
+そのままコピペしてブラウザで確認できる、CSS（スタイルシート）を内包したHTMLファイルを作成しました。
+
+システムのユーザーガイドやFAQページに馴染むよう、清潔感のあるブルーを基調としたモダンなデザインに仕上げています。
+
+HTML
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q&A ページ案</title>
+    <style>
+        /* 基本設定 */
+        body {
+            background-color: #f0f2f5;
+            font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        .qa-wrapper {
+            max-width: 700px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 1.5rem;
+            margin-bottom: 40px;
+            color: #2c3e50;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 15px;
+        }
+
+        /* FAQアイテムの構造 */
+        .faq-item {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        /* 質問エリア */
+        .question-box {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+        }
+
+        .icon-q {
+            background-color: #497099;
+            color: #fff;
+            font-weight: bold;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-size: 0.9rem;
+        }
+
+        .question-text {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: #497099;
+            padding-top: 2px;
+        }
+
+        /* 回答エリア */
+        .answer-box {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            margin-top: 10px;
+            background-color: #fcfcfc;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #edf2f7;
+        }
+
+        .icon-a {
+            background-color: #b16067;
+            color: #fff;
+            font-weight: bold;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-size: 0.9rem;
+        }
+
+        .answer-content {
+            flex: 1;
+        }
+
+        /* 強調表現 */
+        .keyword {
+            font-weight: bold;
+            color: #b16067;
+            background: linear-gradient(transparent 70%, #ffdfef 70%);
+        }
+
+        .ui-label {
+            display: inline-block;
+            padding: 2px 10px;
+            background-color: #e9ecef;
+            border: 1px solid #ced4da;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            margin: 0 2px;
+            color: #495057;
+        }
+
+        /* リストの装飾 */
+        ol {
+            margin: 15px 0 0 0;
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 12px;
+        }
+
+        @media (max-width: 480px) {
+            .qa-wrapper { padding: 20px; }
+            .question-text { font-size: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="qa-wrapper">
+    <h1>よくある質問</h1>
+
+    <div class="faq-item">
+        <div class="question-box">
+            <div class="icon-q">Q</div>
+            <div class="question-text">
+                一度申し込んだ講座をキャンセルしたい場合はどうしますか？
+            </div>
+        </div>
+
+        <div class="answer-box">
+            <div class="icon-a">A</div>
+            <div class="answer-content">
+                <p>マイページに、<span class="keyword">申し込み講座一覧</span>が表示されています。</p>
+                <ol>
+                    <li>一覧の中から、該当する講座の<span class="ui-label">詳細ボタン</span>をクリックします。</li>
+                    <li>講座の詳細情報が表示されます。</li>
+                    <li>画面内に表示される<span class="ui-label">キャンセルボタン</span>からお手続きいただけます。</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

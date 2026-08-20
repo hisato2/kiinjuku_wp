@@ -1,0 +1,11 @@
+# Ignore OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Ignore logs
+*.log
+
+# (Optional) ignore local config files if any
+*.local.php

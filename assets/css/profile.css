@@ -1,0 +1,8 @@
+section.my-profile form.form-wrapper {
+    max-width: 100%;
+}
+@media (max-width: 768px) {
+    section.my-profile form.form-wrapper {
+        margin-top: 0;
+    }
+}

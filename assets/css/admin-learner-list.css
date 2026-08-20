@@ -1,0 +1,131 @@
+
+/* ========== ツールバー / フィルタ ========== */
+.admin-toolbar h1{margin:0 0 1rem}
+.filters{margin-bottom:1rem}
+
+.toolbar-row{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:flex-end}
+
+.tool{display:flex;gap:8px;align-items:center;flex:0 0 auto}
+.tool label{font-size:.95rem;color:#555}
+.tool .chk{display:inline-flex;gap:6px;align-items:center}
+
+.tool input,
+.tool select,
+.tool textarea{
+  padding:6px 8px;
+  border:1px solid #ccc;
+  border-radius:6px;
+  box-sizing:border-box;
+  max-width:100%;
+}
+.tool input[type="text"],
+.tool input[type="search"]{width:24ch}
+.tool textarea{width:40ch;resize:vertical}
+
+.admin-toolbar .tool.is-compact{flex:0 0 auto;width:auto}
+.admin-toolbar .tool.is-compact label.chk{padding:0}
+
+/* チェックボックスの幅広対策 */
+.admin-toolbar .tool .chk input[type="checkbox"]{
+  width:auto;min-width:16px;height:16px;margin:0;padding:0;
+  vertical-align:middle;appearance:auto;-webkit-appearance:checkbox;
+}
+
+/* ========== パネル（検索・まとめて更新） ========== */
+.admin-panel{
+  padding:4px;border:1px solid #e2e8f0;border-radius:12px;
+  background:#fff;margin-bottom:12px
+}
+.admin-panel__title{margin:0 0 10px;font-size:16px;color:#334155}
+
+.admin-filters{display:flex;flex-direction:column;gap:12px}
+.filter-row{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.field-label{min-width:84px;color:#475569;font-weight:600}
+
+.segmented{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.segmented__item{
+  display:flex;align-items:center;gap:6px;
+  padding:6px 10px;border:1px solid #e2e8f0;border-radius:10px;background:#fff
+}
+.segmented__item input{margin:0}
+
+.input{padding:8px 10px;border:1px solid #cbd5e1;border-radius:8px;line-height:1.2}
+.input--sm{width:120px}
+.input--md{width:220px}
+.input--lg{width:460px}
+
+.chk{display:flex;align-items:center;gap:6px}
+.chk input{margin:0}
+
+.scope-fields{display:none;align-items:center;gap:12px}
+.actions-row{display:flex;align-items:center;gap:8px;margin-left:auto}
+.spacer-md{display:block;height:8px}
+
+/* ========== ボタン ========== */
+.btn{
+  display:inline-block;padding:6px 10px;border:1px solid #cbd5e1;border-radius:8px;
+  text-decoration:none;color:#334155;background:#fff;cursor:pointer;font-weight:400
+}
+.btn:hover{background:#f3f3f3}
+.btn.small{padding:4px 8px;font-size:.9rem}
+.btn.primary{background:#2563eb;color:#fff;border-color:#2563eb}
+.btn.is-active{background:#333;color:#fff;border-color:#333}
+.btns{display:inline-flex;gap:6px}
+
+/* ========== まとめて更新フォーム ========== */
+.bulk-form{margin:12px 0 16px}
+.bulk-grid{
+  display:grid;grid-template-columns:repeat(6,minmax(160px,1fr));
+  gap:10px 12px;align-items:end
+}
+.bulk-grid input{padding:6px 8px;border:1px solid #ccc;border-radius:6px}
+.bulk-actions{display:flex;gap:8px;align-items:center}
+.bulk-actions .help{color:#666;font-size:.9rem}
+
+/* ========== テーブル ========== */
+.table-wrap{overflow-x:auto}
+
+.admin-table{
+  width:100%;border-collapse:collapse;font-size:.95rem
+}
+.admin-table th,
+.admin-table td{
+  border-bottom:1px solid #6b6b6b; /* ← 一貫した境界線に統一 */
+  padding:8px 10px;text-align:left;vertical-align:middle
+}
+.admin-table thead th{
+  background:#f8fafc;white-space:nowrap;position:sticky;top:0;z-index:1
+}
+
+/* ========== ページャ（必要な場合） ========== */
+.pager{margin-top:16px}
+.page-link{
+  display:inline-block;padding:6px 9px;border:1px solid #999;border-radius:6px;margin-right:6px;text-decoration:none
+}
+.page-link.is-active{background:#333;color:#fff;border-color:#333}
+
+/* ========== 通知 ========== */
+.notice{font-size:14px}
+
+.member-table-wrapper table {
+  margin: 0 auto;
+  border-collapse: collapse;
+  width: 90%;
+}
+.member-table-wrapper th,
+.member-table-wrapper td {
+  border: 1px solid #ccc;
+  /*padding: 12px 15px;*/
+  text-align: center;
+}
+.member-table-wrapper th {
+  background-color: #f5f5f5;
+  font-weight: bold;
+}
+.member-table-wrapper tr:nth-child(even) {
+  background-color: #fafafa;
+}
+.member-table-wrapper tr:hover {
+  background-color: #eaeaea;
+}
+
